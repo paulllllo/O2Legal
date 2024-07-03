@@ -6,6 +6,8 @@ from os import environ
 from flask import Flask, render_template, make_response, jsonify, request
 from flask_cors import CORS
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 app.register_blueprint(app_views)
 cors = CORS(app, resources={r"/api/v1/*": {"origins": "*"}})
